@@ -1,3 +1,2 @@
-##Base Code
 
-Adafruit supplies a helpful simple player that 
+Adafruit supplies a helpful library of examples to get started. The [simple_player](https://github.com/richar66/AdafruiMP3PlayerFinalProject/blob/master/Testing/player_simple/player_simple.ino) file is a combination of the simple player provided from Adafruit and the general purpose input/output pin test file.  
