@@ -1,3 +1,3 @@
 ##Base Code
 
-Ada fruit supplies a helpful simple player that 
+Adafruit supplies a helpful simple player that 
