@@ -1,5 +1,5 @@
 
-###Welcome to the Adafruit MP3 Player Final Project wiki!
+###Welcome to the Adafruit MP3 Player wiki!
 ####Below are links to navigate the pages.
 
 + [1. About the MP3 Player](https://github.com/richar66/AdafruiMP3PlayerFinalProject/wiki/1.-About-the-MP3-Player)
